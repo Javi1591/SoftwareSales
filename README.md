@@ -6,7 +6,7 @@ Developed using **Visual Studio 2022** as part of a classroom programming exerci
 
 ---
 
-## 📘 Project Overview
+## Project Overview
 
 The **SoftwareSales** application demonstrates fundamental C++ programming concepts:
 - Input/output using `iostream`
@@ -16,7 +16,7 @@ The **SoftwareSales** application demonstrates fundamental C++ programming conce
 
 ---
 
-## 🧩 Features
+## Features
 
 - User input for quantity and price of software units  
 - Automatic discount calculation based on quantity thresholds  
@@ -27,7 +27,7 @@ The **SoftwareSales** application demonstrates fundamental C++ programming conce
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Language:** C++  
 - **IDE:** Visual Studio 2022  
@@ -35,7 +35,7 @@ The **SoftwareSales** application demonstrates fundamental C++ programming conce
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone the repository:
    ```bash
